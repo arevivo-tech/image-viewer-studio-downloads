@@ -1,0 +1,28 @@
+name: Feature recommendation
+description: Recommend an improvement or new feature
+title: "[Recommendation]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Share the improvement you would like to see. Submissions are public; do not include private information."
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to be able to do?
+      description: Describe the workflow or problem this recommendation addresses.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would your preferred solution look like?
+      description: Describe how you imagine it working.
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Any alternatives or extra context?
+    validations:
+      required: false
