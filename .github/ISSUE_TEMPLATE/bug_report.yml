@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a problem with AI Viewer Studio
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve AI Viewer Studio. Please do not include license keys, passwords, or private information."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that trigger the problem.
+      placeholder: "1. Open...\n2. Select...\n3. See error..."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: e.g. 2.2.18
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: Windows version
+      placeholder: e.g. Windows 11
+    validations:
+      required: false
+  - type: textarea
+    id: additional
+    attributes:
+      label: Screenshots or additional details
+      description: Add any non-sensitive details that may help.
+    validations:
+      required: false
