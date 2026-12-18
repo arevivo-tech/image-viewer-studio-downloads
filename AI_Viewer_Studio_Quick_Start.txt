@@ -1,0 +1,20 @@
+AI Viewer Studio - Quick Start
+
+INSTALLATION
+1. Extract the downloaded ZIP file.
+2. Open the extracted folder.
+3. Double-click the included .bat launcher.
+4. Copy the activation code shown in the app.
+5. Email the code to activate@avi3dstudio.com.
+6. When you receive your activation file, select it in the activation window.
+
+Keep all extracted files together so the app works properly.
+
+FEEDBACK
+Report bugs, suggestions, or feature requests here:
+https://github.com/arevivo-tech/image-viewer-studio-downloads/blob/main/FEEDBACK.md
+
+Please do not post activation codes or personal information publicly.
+
+Thank you for trying AI Viewer Studio!
+AVI3D Studio - Montreal, Canada
